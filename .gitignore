@@ -2,4 +2,6 @@ temp/
 .venv/
 .env
 PRD.md
-chroma_db
+chroma_db/
+uploads/
+__pycache__/
