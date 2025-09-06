@@ -2,3 +2,4 @@ temp/
 .venv/
 .env
 PRD.md
+chroma_db
